@@ -1,4 +1,4 @@
-## 💡 About Me  
+<!-- ## 💡 About Me  -->
 <!-- - 🛠 Building projects with **FullStack**  
 - 🔐 Exploring **InfoSec & Cybersecurity**  
 - 🌍 Always curious about **Web & App Performance Optimization**  
