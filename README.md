@@ -3,7 +3,8 @@
 - 🔐 Exploring **InfoSec & Cybersecurity**  
 - 🌍 Always curious about **Web & App Performance Optimization**  
 - 🎯 Goal: To craft **scalable, secure & open-source friendly** projects  -->
-### Another techie!!!
+ 
+<h1 align="center">Another techie!!!</h1>
 
 
 <!-- <h1 align="center">👋 Hey, I'm A Aashik Ahamed</h1>
@@ -31,7 +32,7 @@
 
 <!-- --- -->
 
-<!-- ## 📊 GitHub Stats -->  
+<h3 align="center"> 📊 GitHub Stats </h3>
 <p align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=aaashikahamed&show_icons=true&count_private=true&rank_icon=github&theme=tokyonight" />
   <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=aaashikahamed&theme=tokyonight" />
@@ -41,24 +42,24 @@
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaashikahamed&layout=compact&langs_count=8&card_width=360&theme=tokyonight" />
 </p> -->
 
----
+<!-- --- -->
 
-## 📈 Contribution Graph  
+<!-- ## 📈 Contribution Graph  
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaashikahamed&theme=tokyo-night&bg_color=00000000&hide_border=true" />
-</p>
+</p> -->
 
----
+<!-- --- -->
 
-## 🏆 GitHub Achievements  
+<!-- ## 🏆 GitHub Achievements  
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=aaashikahamed&theme=tokyonight&no-frame=true&margin-w=10&row=1&column=7" />
 </p>
 
----
+--- -->
 
 
----
+<!-- --- -->
 
 <p align="center">
   <i>“Code is meant to solve problems, not just pass compilers.”</i>
